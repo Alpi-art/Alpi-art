@@ -1,8 +1,8 @@
-### Hi there
+### Mathematics Educator | EdTech & Learning Design | Exploring How AI Learns Math
 
-I am a mathematics teacher with 27 years of experience, and for 19 years I have owned and run a private tutoring center and school in Türkiye.
+My background combines mathematics education, instructional design, educational publishing and hands-on product development.
 
-I like turning classroom questions into things that can be built and tested.
+I have worked as the founder/product lead behind an adaptive mathematics learning platform and developed a system of 1,500+ original mathematics problems.
 
 ### Featured project
 **[polynomial-division-transformer](https://github.com/Alpi-art/polynomial-division-transformer)**: does a tiny Transformer learn polynomial long division?
@@ -15,8 +15,9 @@ I like turning classroom questions into things that can be built and tested.
 It solves new problems of the sizes it trained on, but does not carry the algorithm to longer ones. The repository includes the data generator, model code, metrics, figures and limitations.
 
 ### Focus
-- Mathematics curriculum, lesson and assessment design
-- Learning tools and educational games
-- Python, PyTorch experiments, Lean logic puzzles
+- Instructional and learning design
+- Adaptive and AI-assisted learning
+- Assessment and educational content systems
+- Small machine learning experiments on how models learn mathematics
 
 Languages: Turkish (native), English (B2)
